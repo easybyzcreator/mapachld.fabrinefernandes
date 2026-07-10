@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>M.A.P.A. FF</title>
+    <link rel="icon" type="image/png" href="https://i.ibb.co/mV2GtpNy/mapa-ff.png" />
+    <link rel="apple-touch-icon" href="https://i.ibb.co/mV2GtpNy/mapa-ff.png" />
+    <meta name="apple-mobile-web-app-title" content="M.A.P.A. FF" />
+    <meta name="application-name" content="M.A.P.A. FF" />
+    <meta name="theme-color" content="#56C45F" />
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --brand-green: #56C45F;
+        --brand-yellow: #F9DC3F;
+        --brand-light: #F5F9F5;
+      }
+      @media print {
+        body {
+          background: white !important;
+          color: black !important;
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+        body * {
+          visibility: hidden;
+        }
+        #printable-ficha, #printable-ficha *, #print-area, #print-area * {
+          visibility: visible;
+        }
+        #printable-ficha, #print-area {
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: 100% !important;
+          max-width: 100% !important;
+          height: auto !important;
+          max-height: none !important;
+          overflow: visible !important;
+          border: none !important;
+          box-shadow: none !important;
+          background: white !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        .no-print {
+          display: none !important;
+          visibility: hidden !important;
+        }
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                green: 'var(--brand-green, #649e59)',
+                yellow: 'var(--brand-yellow, #F4C430)',
+                light: 'var(--brand-light, #F5F9F5)',
+                text: '#4A4A4A'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              hand: ['Comic Sans MS', 'Chalkboard SE', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "vite": "https://aistudiocdn.com/vite@^7.2.4",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-50 text-slate-800 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
